@@ -3,8 +3,6 @@ The Digital Maker Collective, are an open group of University of the Arts staff,
 **Planning for the Tate Exchange Events**
 
 Please see the [Tate Exchange website](http://www.tate.org.uk/visit/tate-modern/tate-exchange) for info about TeX.
-
-We are also encouraged to collaborate with the other Tate associates listed on the Tate Exchange website, e.g we are currently talking to People’s Bureau, London Connected Learning Centre, and others.
  
 **Main points to share:**
 
@@ -13,6 +11,8 @@ We the (Digital Maker Collective/UAL Digital Learning Teaching & Enhancement) wi
 We also have an additional enclosed presentation space (seats 60) reserved to run symposiums.
 
 Our events will be open to the public. The public will be invited to participate in exploratory digital making workshops and debates around technology, the Tate collection and the arts.
+
+We are also encouraged to collaborate with the other Tate associates listed on the Tate Exchange website, e.g we are currently talking to People’s Bureau, London Connected Learning Centre, and others.
 
 **Plan/approach**
 
