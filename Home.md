@@ -10,7 +10,9 @@ We are working on the title, themes & strapline, along these lines: Digital Make
 
 A hive of interconnected pop-up digital making activities, exchanges & collaborations, which explore the impacts of emergent digital technology across Design, Art & Education.
  
-Visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests to explore themes such as: This is where we are starting to decide on the final main themes, based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
+Visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests to explore themes such as: 
+
+This is where we are starting to decide on the final main themes, based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
 
 **Title ideas/themes ....**
 
@@ -31,9 +33,14 @@ Visitors to Tate Exchange are invited to join, play, share, debate, learn & coll
 * Tech Apocalypse 
 * Digital revolution 
 
-* Connecting
+* Connecting/Connect
+* interconnected
 * Knowledge
-* the Commons
+* The Commons
+* Open
+* Hive
+* Cluster
+* Critical Mass
 
 **Subjects/themes/projects such as:**
 
