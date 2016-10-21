@@ -1,0 +1,52 @@
+**We are working on the title, themes & strapline based on the journey so far, along these lines: **
+
+A hive of interconnected pop-up digital making activities, exchanges & collaborations, where visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests.
+
+This is where we are starting to decide on the final main themes (what to expect), based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
+
+**Title/ideas/themes ....**
+
+* Digital Entities 
+* Activism
+* creativity 
+* Democracy 
+* Education 
+* Value
+* Physical and Virtual 
+* Bodies
+* Histories 
+* Economies
+* Deconstructing Digital
+* Transforming the Digital 
+* Confronting
+* Risk and Subversion 
+* Subversion
+* Resistance
+* Reclaiming
+* Boundries
+* Changing Environment
+
+* Tech Fiction
+* Digital Maker Exchange
+* Digital Friction - Tech Friction
+* Tech Apocalypse 
+* Digital revolution 
+
+* Connecting/Connect
+* interconnected
+* Intervention
+* Knowledge
+* The Commons
+* Open
+* Hive
+* Cluster
+* Critical Mass
+* Ideal 
+* Synthesis 
+* All-embracing
+* Engagement 
+* Construction
+
+**Other subjects/themes/projects such as:**
+
+Pervasive Tech, Ubiquitous or Physical Computing, Digital Resistance/ Control/Conflict/Anxiety in art/design practice, Digital Subversion or Risk in art & design practice, Presence/Human and the digital, Social intervention, Virtual/Actual/Mixed Realities, Machines & machine learning, Hybrid analogue & digital, Unidentified digital, Digital craft, Technological singularity/AI etc.
