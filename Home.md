@@ -12,7 +12,21 @@ A hive of interconnected pop-up digital making activities, exchanges & collabora
  
 Visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests to explore themes such as: This is where we are starting to decide on the final main themes, based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
 
-Subjects/themes/projects such as:
+**Title ideas/themes ....**
+
+Deconstructing Digital
+Digital Reclaim
+Transforming the Digital 
+Confronting the machine
+Risk and Subversion 
+Subversion
+Resistance
+
+Tech Fiction
+Digital Maker Exchange
+Digital Friction - Tech Friction
+  
+**Subjects/themes/projects such as:**
 
 Pervasive Tech, Ubiquitous or Physical Computing, Digital Resistance/ Control/Conflict/Anxiety in art/design practice, Digital Subversion or Risk in art & design practice, Presence/Human and the digital, Social intervention, Virtual/Actual/Mixed Realities, Machines & machine learning, Hybrid analogue & digital, Unidentified digital, Digital craft, Technological singularity/AI etc.
  
