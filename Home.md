@@ -17,6 +17,11 @@ This is where we are starting to decide on the final main themes, based on what 
 **Title ideas/themes ....**
 
 * Digital Entities 
+* Activism
+* creativity 
+* Democracy 
+* Education 
+* Value
 * Physical and Virtual  
 * Deconstructing Digital
 * Transforming the Digital 
@@ -42,7 +47,7 @@ This is where we are starting to decide on the final main themes, based on what 
 * Cluster
 * Critical Mass
 
-**Subjects/themes/projects such as:**
+**Other subjects/themes/projects such as:**
 
 Pervasive Tech, Ubiquitous or Physical Computing, Digital Resistance/ Control/Conflict/Anxiety in art/design practice, Digital Subversion or Risk in art & design practice, Presence/Human and the digital, Social intervention, Virtual/Actual/Mixed Realities, Machines & machine learning, Hybrid analogue & digital, Unidentified digital, Digital craft, Technological singularity/AI etc.
  
