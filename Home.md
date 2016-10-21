@@ -31,7 +31,10 @@ Visitors to Tate Exchange are invited to join, play, share, debate, learn & coll
 * Tech Apocalypse 
 * Digital revolution 
 
-  
+* Connecting
+* Knowledge
+* the Commons
+
 **Subjects/themes/projects such as:**
 
 Pervasive Tech, Ubiquitous or Physical Computing, Digital Resistance/ Control/Conflict/Anxiety in art/design practice, Digital Subversion or Risk in art & design practice, Presence/Human and the digital, Social intervention, Virtual/Actual/Mixed Realities, Machines & machine learning, Hybrid analogue & digital, Unidentified digital, Digital craft, Technological singularity/AI etc.
