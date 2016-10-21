@@ -14,17 +14,23 @@ Visitors to Tate Exchange are invited to join, play, share, debate, learn & coll
 
 **Title ideas/themes ....**
 
-Deconstructing Digital
-Digital Reclaim
-Transforming the Digital 
-Confronting the machine
-Risk and Subversion 
-Subversion
-Resistance
+* Digital Entities 
+* Physical and Virtual  
+* Deconstructing Digital
+* Transforming the Digital 
+* Confronting
+* Risk and Subversion 
+* Subversion
+* Resistance
+* Reclaiming
+* Boundries
 
-Tech Fiction
-Digital Maker Exchange
-Digital Friction - Tech Friction
+* Tech Fiction
+* Digital Maker Exchange
+* Digital Friction - Tech Friction
+* Tech Apocalypse 
+* Digital revolution 
+
   
 **Subjects/themes/projects such as:**
 
