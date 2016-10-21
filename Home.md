@@ -20,10 +20,8 @@ The Digital Maker Collective (any interested UAL/CCW staff, student & alumni) ai
 
 The Collective will co-curate a number of different participatory activities, which explore various themes and potential relationships; these can run on as many of our days as you wish e.g. over Feb & March dates.
 
-This is not an exhibition of individuals work, all activities, events, installations, symposium or interventions must be participatory in some way, engage the audience and involve some sort of collaboration with the wider Digital maker Collective in its development (this could be as simple as regularly sharing your ideas/proposals with the collective).
+This is not an exhibition of individuals work, all activities, events, installations, symposium or interventions must be participatory in some way, engage the audience and involve some sort of collaboration with the wider Digital maker Collective in its development (this could be as simple as regularly sharing/inviting the collective to contribute & get involved in your ideas/proposals).
 
-Anyone (UAL) at this stage is free to submit an expression of interest for an activity, event, installations, symposium, intervention or just decale an interest as an Individual.
+Anyone (UAL) at this stage is free to submit an expression of interest for an activity, event, installations, symposium, intervention or just declare an interest as an Individual.
 
 Groups & individuals are free/encouraged to seek funding for their proposals.
-
-
