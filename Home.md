@@ -34,6 +34,7 @@ This is where we are starting to decide on the final main themes, based on what 
 * Resistance
 * Reclaiming
 * Boundries
+* Changing Environment
 
 * Tech Fiction
 * Digital Maker Exchange
@@ -43,12 +44,18 @@ This is where we are starting to decide on the final main themes, based on what 
 
 * Connecting/Connect
 * interconnected
+* Intervention
 * Knowledge
 * The Commons
 * Open
 * Hive
 * Cluster
 * Critical Mass
+* Ideal 
+* Synthesis 
+* All-embracing
+* Engagement 
+* Construction
 
 **Other subjects/themes/projects such as:**
 
