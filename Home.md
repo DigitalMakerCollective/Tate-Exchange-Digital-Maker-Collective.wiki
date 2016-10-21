@@ -4,64 +4,6 @@ The Digital Maker Collective, are an open group of University of the Arts staff,
 
 Please see the [Tate Exchange website](http://www.tate.org.uk/visit/tate-modern/tate-exchange) for info about TeX.
 
-We are working on the title, themes & strapline, along these lines: Digital Maker Collective 
-
-**What we will be doing:**
-
-A hive of interconnected pop-up digital making activities, exchanges & collaborations, which explore the impacts of emergent digital technology across Design, Art & Education.
- 
-Visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests to explore themes such as: 
-
-This is where we are starting to decide on the final main themes, based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
-
-**Title ideas/themes ....**
-
-* Digital Entities 
-* Activism
-* creativity 
-* Democracy 
-* Education 
-* Value
-* Physical and Virtual 
-* Bodies
-* Histories 
-* Economies
-* Deconstructing Digital
-* Transforming the Digital 
-* Confronting
-* Risk and Subversion 
-* Subversion
-* Resistance
-* Reclaiming
-* Boundries
-* Changing Environment
-
-* Tech Fiction
-* Digital Maker Exchange
-* Digital Friction - Tech Friction
-* Tech Apocalypse 
-* Digital revolution 
-
-* Connecting/Connect
-* interconnected
-* Intervention
-* Knowledge
-* The Commons
-* Open
-* Hive
-* Cluster
-* Critical Mass
-* Ideal 
-* Synthesis 
-* All-embracing
-* Engagement 
-* Construction
-
-**Other subjects/themes/projects such as:**
-
-Pervasive Tech, Ubiquitous or Physical Computing, Digital Resistance/ Control/Conflict/Anxiety in art/design practice, Digital Subversion or Risk in art & design practice, Presence/Human and the digital, Social intervention, Virtual/Actual/Mixed Realities, Machines & machine learning, Hybrid analogue & digital, Unidentified digital, Digital craft, Technological singularity/AI etc.
- 
-
 We are also encouraged to collaborate with the other Tate associates listed on the Tate Exchange website, e.g we are currently talking to People’s Bureau, London Connected Learning Centre, and others.
  
 **Main points to share:**
