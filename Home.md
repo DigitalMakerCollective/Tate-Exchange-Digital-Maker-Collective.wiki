@@ -22,7 +22,10 @@ This is where we are starting to decide on the final main themes, based on what 
 * Democracy 
 * Education 
 * Value
-* Physical and Virtual  
+* Physical and Virtual 
+* Bodies
+* Histories 
+* Economies
 * Deconstructing Digital
 * Transforming the Digital 
 * Confronting
