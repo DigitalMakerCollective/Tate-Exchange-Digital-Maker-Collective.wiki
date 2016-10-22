@@ -6,7 +6,8 @@ This is where we are starting to decide on the final main themes (what to expect
 
 **Title/ideas/themes ....**
 
-* Digital Entities 
+* Digital Entities
+* Collaborative Digital Making 
 * Activism
 * creativity 
 * Democracy 
