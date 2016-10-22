@@ -8,7 +8,7 @@ Things we aim to demonstrate:
 
 * How artists and designers can drive digital innovation
 * Demonstrate the importance of collaboration, coproduction & openness 
-* Importance of risk taking & exploring unknowns
+* Encourage risk taking & to explore the unknown
 
 **Title/ideas/themes ....**
 
