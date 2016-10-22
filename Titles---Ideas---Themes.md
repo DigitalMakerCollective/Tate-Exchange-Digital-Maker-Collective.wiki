@@ -6,9 +6,9 @@ This is where we are starting to decide on the final main themes (what to expect
 
 Things we aim to demonstrate:
 
-* How artists and designers can drive digital innovation
-* Demonstrate the importance of collaboration, coproduction & openness 
-* Encourage risk taking & to explore the unknown
+* How artists and designers drive digital innovation
+* The importance of collaboration, coproduction & openness in Tech learning & innovation  
+* Encouraging risk taking & exploring unknowns
 
 **Title/ideas/themes ....**
 
