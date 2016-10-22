@@ -1,6 +1,6 @@
 **We are working on the title, themes & strapline based on the journey so far, along these lines:**
 
-A hive of interconnected pop-up digital making activities, exchanges & collaborations, where visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests.
+A hive (or melting pot?) of interconnected pop-up digital making activities, exchanges & collaborations, where visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests.
 
 This is where we are starting to decide on the final main themes (what to expect), based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
 
