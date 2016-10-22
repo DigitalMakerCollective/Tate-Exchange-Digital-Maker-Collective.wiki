@@ -27,6 +27,7 @@ This is where we are starting to decide on the final main themes (what to expect
 * Changing Environment
 
 * Tech Fiction
+Age of Interruption 
 * Digital Maker Exchange
 * Digital Friction - Tech Friction
 * Tech Apocalypse 
@@ -34,6 +35,8 @@ This is where we are starting to decide on the final main themes (what to expect
 
 * Connecting/Connect
 * interconnected
+Melting Pot
+Heterogeneous/homogeneous
 * Intervention
 * Knowledge
 * The Commons
