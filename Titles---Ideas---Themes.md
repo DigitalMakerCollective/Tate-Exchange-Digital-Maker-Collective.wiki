@@ -4,6 +4,10 @@ A hive (or melting pot?) of interconnected pop-up digital making activities, exc
 
 This is where we are starting to decide on the final main themes (what to expect), based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
 
+Things we aim to demonstrate:
+
+How artists and designers can drive digital innovation
+
 **Title/ideas/themes ....**
 
 * Digital Entities
