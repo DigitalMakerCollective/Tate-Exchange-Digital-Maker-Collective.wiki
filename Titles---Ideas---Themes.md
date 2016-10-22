@@ -16,6 +16,7 @@ How artists and designers can drive digital innovation
 * creativity 
 * Democracy 
 * Education/Edu 
+* STEM + Art = STEAM
 * Value
 * Physical and Virtual 
 * Bodies
@@ -39,6 +40,7 @@ How artists and designers can drive digital innovation
 * Digital revolution 
 
 * Connecting/Connect
+* Incubator
 * interconnected
 * Melting Pot
 * Network 
