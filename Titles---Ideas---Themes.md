@@ -62,6 +62,7 @@ Things we aim to demonstrate:
 * All-embracing
 * Engagement 
 * Construction
+* Interactive technology 
 
 **Other subjects/themes/projects such as:**
 
