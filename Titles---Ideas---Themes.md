@@ -15,6 +15,7 @@ Things we aim to demonstrate:
 
 * Digital Entities
 * Unknowns 
+* Virtually Real
 * Digital Entities & Unknowns 
 * Collaborative Digital Making 
 * Activism
