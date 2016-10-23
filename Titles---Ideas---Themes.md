@@ -8,6 +8,7 @@ Things we aim to demonstrate:
 
 * How artists and designers drive digital innovation
 * The importance of collaboration, coproduction & openness in Tech learning & innovation  
+* Explore collaborative making process
 * Encouraging risk taking & exploring unknowns
 
 **Title/ideas/themes ....**
