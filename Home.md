@@ -25,3 +25,9 @@ This is not an exhibition of individuals work, all activities, events, installat
 Anyone (UAL) at this stage is free to submit an expression of interest for an activity, event, installations, symposium, intervention or just declare an interest as an Individual.
 
 Groups & individuals are free/encouraged to seek funding for their proposals.
+
+**Equipment:** for proposed to use within your projects must be within your capacity to provide, this could be equipment you have or can loan from the College loans stores. 
+
+The Digital Maker Collective has a limited amount of kit we can use and share, we will be trying to get more kit but we cannot count on this so best you have a sustainable approach to planning equipment use. 
+
+We will submit a Wish List to the Tate but again this will be limited and have to be shared (expect some Tate large TVs, few ipads, projectors).
