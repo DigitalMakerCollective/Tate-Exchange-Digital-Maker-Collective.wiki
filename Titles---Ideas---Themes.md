@@ -2,21 +2,7 @@
 
 **Critical Mass: Transforming The Digital**  
 
-Reclaim, confront and explore the unknowns of technology through creativity with artists, designers, students and teachers of the Digital Maker Collective. A hive of interconnected pop-up digital making activities, exchanges & collaborations will question the value of technologies in the arts, education and society through risk taking, subversion, play, debate and collaboration.   
-
-boundaries of
-creativity 
-Value 
-Deconstructing Digital 
-Confronting
-Risk and Subversion 
-Reclaiming
-Boundries
-Critical Mass
-
- 
-
-A hive (or melting pot?) of interconnected pop-up digital making activities, exchanges & collaborations, where visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests.
+Reclaim, confront and explore the unknowns and boundaries of technology through creativity with artists, designers, students and teachers of the Digital Maker Collective. A hive of interconnected pop-up digital making activities, exchanges & collaborations will question the value of technologies in the arts, education and society through risk taking, subversion, play, debate and collaboration.   
 
 This is where we are starting to decide on the final main themes (what to expect), based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
 
