@@ -13,9 +13,10 @@ Things we aim to demonstrate:
 
 **Title/ideas/themes ....**
 
+* Virtuality 
 * Digital Entities
 * Unknowns 
-* Virtually Real
+* Virtually Actual
 * Digital Entities & Unknowns 
 * Collaborative Digital Making 
 * Activism
@@ -37,6 +38,7 @@ Things we aim to demonstrate:
 * Reclaiming
 * Boundries
 * Changing Environment
+* Virtually Real
 
 * Tech Fiction
 * Age of Interruption - Interruptive 
