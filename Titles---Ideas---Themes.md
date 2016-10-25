@@ -2,7 +2,7 @@
 
 **Digital Making Critical Mass**
 
-Come and join artists, designers, students and teachers of the Digital Maker Collective and a critical mass of interconnected pop-up digital making activities, exchanges & collaborations as we reclaim, confront and explore the unknowns of technology through creativity, risk taking and play. 
+Come and join the Digital Maker Collective artists, designers, students and teachers in a critical mass of interconnected pop-up digital making activities, exchanges & collaborations which reclaim, confront and explore the unknowns of technology through creativity, risk taking and play. 
 
 
 ........
