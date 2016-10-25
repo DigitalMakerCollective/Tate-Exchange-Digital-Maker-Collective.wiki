@@ -6,7 +6,7 @@ Technology is rapidly transforming the way we live, learn, work and interact, wh
 
 Reclaim, confront and explore the unknowns and boundaries of technology through creativity with artists, designers, students and teachers of the Digital Maker Collective. 
 
-A hive of interconnected pop-up digital making activities, exchanges & collaborations which question the value of technologies in the arts, education, society through risk taking, subversion, play, debate, and collaboration.   
+Come and join our critical mass of interconnected pop-up digital making activities, exchanges & collaborations which question the value of technologies in the arts, education, society through risk taking, subversion, play, debate, and collaboration.   
 
 This is where we are starting to decide on the final main themes (what to expect), based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
 
