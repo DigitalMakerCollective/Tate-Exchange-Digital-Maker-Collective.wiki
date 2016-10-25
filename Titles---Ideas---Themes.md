@@ -12,8 +12,7 @@ Things we aim to demonstrate:
 * Encouraging risk taking & exploring unknowns
 
 **Title/ideas/themes ....**
-
-* Virtuality 
+ 
 * Digital Entities
 * Unknowns 
 * Virtually Actual
@@ -39,6 +38,7 @@ Things we aim to demonstrate:
 * Boundries
 * Changing Environment
 * Virtually Real
+* Virtuality
 
 * Tech Fiction
 * Age of Interruption - Interruptive 
@@ -66,6 +66,7 @@ Things we aim to demonstrate:
 * Engagement 
 * Construction
 * Interactive technology 
+* Tech Gig
 
 **Other subjects/themes/projects such as:**
 
