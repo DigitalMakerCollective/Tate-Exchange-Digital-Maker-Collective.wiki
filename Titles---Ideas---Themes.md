@@ -2,8 +2,9 @@
 
 **Transforming The Digital:**  
 
-Reclaim, confront and explore the unknowns of technology through creativity with artists, designers, students and teachers of the Digital maker Collective. as we deconstruct the digital through a hive of interconnected pop-up digital making activities, exchanges & collaborations. Question our relationship with technologies trough play, debate & collaborate.  
+Reclaim, confront and explore the unknowns of technology through creativity with artists, designers, students and teachers of the Digital maker Collective. A hive of interconnected pop-up digital making activities, exchanges & collaborations will question the value of technologies in the arts, education and society through risk taking, subversion, play, debate and collaboration.   
 
+boundaries of
 creativity 
 Value 
 Deconstructing Digital 
