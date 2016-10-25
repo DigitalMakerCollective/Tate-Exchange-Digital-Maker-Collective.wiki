@@ -1,8 +1,8 @@
 **We are working on the title, themes & strapline based on the journey so far, along these lines:**
 
-**Transforming The Digital:**  
+**Critical Mass: Transforming The Digital**  
 
-Reclaim, confront and explore the unknowns of technology through creativity with artists, designers, students and teachers of the Digital maker Collective. A hive of interconnected pop-up digital making activities, exchanges & collaborations will question the value of technologies in the arts, education and society through risk taking, subversion, play, debate and collaboration.   
+Reclaim, confront and explore the unknowns of technology through creativity with artists, designers, students and teachers of the Digital Maker Collective. A hive of interconnected pop-up digital making activities, exchanges & collaborations will question the value of technologies in the arts, education and society through risk taking, subversion, play, debate and collaboration.   
 
 boundaries of
 creativity 
