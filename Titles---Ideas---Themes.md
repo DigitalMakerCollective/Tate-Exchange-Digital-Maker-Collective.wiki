@@ -1,5 +1,9 @@
 **We are working on the title, themes & strapline based on the journey so far, along these lines:**
 
+**Transforming The Digital:** Join the Digital maker Collective artists and explore the unknown  
+
+designers, students, teachers and sector guests in a hive of interconnected pop-up digital making activities, exchanges & collaborations which question our relationship with technologies trough play, debate & collaborate.
+
 A hive (or melting pot?) of interconnected pop-up digital making activities, exchanges & collaborations, where visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests.
 
 This is where we are starting to decide on the final main themes (what to expect), based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
