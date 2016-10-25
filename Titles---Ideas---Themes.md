@@ -2,7 +2,7 @@
 
 **Digital Making Critical Mass**
 
-We hear a lot about how digital transforms our lives,   Transforming The Digital: What happens when we all stop being consumers of technology and instead become the makers of technology?
+Technology is rapidly transforming the way we live, learn, work and interact, what happens when we want to stop being transformed by the technology and instead be the one doing the transforming?
 
 Reclaim, confront and explore the unknowns and boundaries of technology through creativity with artists, designers, students and teachers of the Digital Maker Collective. 
 
