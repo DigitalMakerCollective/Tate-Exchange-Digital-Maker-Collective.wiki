@@ -1,8 +1,19 @@
 **We are working on the title, themes & strapline based on the journey so far, along these lines:**
 
-**Transforming The Digital:** Join the Digital maker Collective artists and explore the unknown  
+**Transforming The Digital:**  
 
-designers, students, teachers and sector guests in a hive of interconnected pop-up digital making activities, exchanges & collaborations which question our relationship with technologies trough play, debate & collaborate.
+Reclaim, confront and explore the unknowns of technology through creativity with artists, designers, students and teachers of the Digital maker Collective. as we deconstruct the digital through a hive of interconnected pop-up digital making activities, exchanges & collaborations. Question our relationship with technologies trough play, debate & collaborate.  
+
+creativity 
+Value 
+Deconstructing Digital 
+Confronting
+Risk and Subversion 
+Reclaiming
+Boundries
+Critical Mass
+
+ 
 
 A hive (or melting pot?) of interconnected pop-up digital making activities, exchanges & collaborations, where visitors to Tate Exchange are invited to join, play, share, debate, learn & collaborate with Digital Maker Collective artists, designers, students, teachers and sector guests.
 
@@ -11,7 +22,7 @@ This is where we are starting to decide on the final main themes (what to expect
 Things we aim to demonstrate:
 
 * How artists and designers drive digital innovation
-* The importance of collaboration, coproduction & openness in Tech learning & innovation  
+* The importance of collaboration, co-production & openness in Tech learning & innovation  
 * Explore collaborative making process
 * Encouraging risk taking & exploring unknowns
 
