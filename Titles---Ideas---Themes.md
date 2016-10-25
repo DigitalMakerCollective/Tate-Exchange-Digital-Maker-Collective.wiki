@@ -1,4 +1,4 @@
-**We are working on the title, themes & strapline based on the journey so far, along these lines:**
+**The working title, themes & strapline based on the journey so far, along these lines:**
 
 **Critical Mass: Transforming The Digital**  
 
