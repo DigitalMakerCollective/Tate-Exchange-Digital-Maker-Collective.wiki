@@ -1,6 +1,6 @@
 **The working title, themes & strapline based on the journey so far, along these lines:**
 
-**Digital Maker Collective**
+**Digital Maker Collective Tate Gig**
 
 Come along and join a maze of interconnected pop-up digital making activities, exchanges & collaborations which aim to reclaim, confront and explore the unknowns of technology through creativity, risk taking and play with artists, designers, students and teachers from the University of the Arts London, Digital Maker Collective. 
 
