@@ -1,8 +1,8 @@
 **The working title, themes & strapline based on the journey so far, along these lines:**
 
-**Digital Making Machine**
+**Digital Maker Collective**
 
-Come and join Digital Maker Collective, artists, designers, students and teachers in a critical mass of interconnected pop-up digital making activities, exchanges & collaborations which aim to reclaim, confront and explore the unknowns of technology through creativity, risk taking and play. 
+Come along and join a maze of interconnected pop-up digital making activities, exchanges & collaborations which aim to reclaim, confront and explore the unknowns of technology through creativity, risk taking and play with artists, designers, students and teachers from the University of the Arts London. 
 
 ........
 
