@@ -2,7 +2,7 @@
 
 **Digital Maker Collective**
 
-Join a maze of interconnected pop-up digital making activities, exchanges & collaborations, help us reclaim, confront and explore the unknowns of technology through creativity, risk taking and play with artists, designers, students and teachers from the University of the Arts London. 
+Join in a network of interconnected pop-up digital making activities, exchanges & collaborations, help us reclaim, confront and explore the unknowns of technology through creativity, risk taking and play with artists, designers, students and teachers from the University of the Arts London. 
 
 ........ 
 
