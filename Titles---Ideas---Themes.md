@@ -6,7 +6,9 @@ Come along and join a maze of interconnected pop-up digital making activities, e
 
 ........ 
 
-Technology is rapidly transforming the way we live, learn, work and interact, what happens when we want to stop being transformed and instead be the transformers of technology ?
+Technology is rapidly transforming the way we live, learn, work and interact, what happens when we stop being transformed and instead start transforming the technology?
+
+
  
 This is where we are starting to decide on the final main themes (what to expect), based on what intervention/activities are being proposed by individuals and groups of the collective (open to anyone at the moment in terms of collaboration).
 
