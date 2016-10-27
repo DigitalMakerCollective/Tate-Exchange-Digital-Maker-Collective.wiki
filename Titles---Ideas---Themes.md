@@ -4,7 +4,7 @@
 
 Technology is rapidly transforming the way we live, learn, work and interact, but what happens when we start transforming the technology ?
 
-Join in a network of interconnected pop-up digital making activities, exchanges & collaborations, help reclaim, confront and explore the unknowns of technology through creativity, risk taking and play with artists, designers, students and teachers from the University of the Arts London. 
+Join in a network of interconnected pop-up digital making activities, exchanges & collaborations, help reclaim, confront and explore the unknowns of technology through creativity, risk taking and play with artists, designers, students and staff from the University of the Arts London. 
 
 ........ 
 
