@@ -1,6 +1,6 @@
 **The working title, themes & strapline based on the journey so far, along these lines:**
 
-**Digital Maker Collective Critical Mass**
+**Tech Fiction**
 
 Technology is rapidly transforming the way we live, learn, work and interact, but what happens when we start transforming the technology ?
 
