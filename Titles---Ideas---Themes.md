@@ -6,7 +6,7 @@ Join in a network of interconnected pop-up digital making activities, exchanges 
 
 ........ 
 
-Technology is rapidly transforming the way we live, learn, work and interact, but what happens when we start to be the ones transforming the technology ?
+Technology is rapidly transforming the way we live, learn, work and interact, but what happens when we start transforming the technology ?
 
 
  
